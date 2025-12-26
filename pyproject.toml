@@ -1,0 +1,21 @@
+[project]
+name = "muon-experiments"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "huggingface-hub>=1.2.1",
+    "numpy>=2.3.5",
+    "torch>=2.9.1",
+]
+
+[dependency-groups]
+dev = [
+    "matplotlib>=3.10.7",
+    "mplcyberpunk>=0.7.6",
+    "pre-commit>=4.5.0",
+    "ruff>=0.14.8",
+    "seaborn>=0.13.2",
+    "wandb>=0.23.1",
+]
